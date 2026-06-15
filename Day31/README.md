@@ -21,7 +21,7 @@ This command showed the first process running on the system. I learned that `sys
 ### Screenshot 1
 
 ```markdown
-![PID 1 - systemd](images/31t1.png)
+![PID 1 - systemd](31t1.png)
 ```
 
 ---
@@ -46,7 +46,7 @@ I learned:
 ### Screenshot 2
 
 ```markdown
-![Current Shell Information](images/31t2.png)
+![Current Shell Information](31t2.png)
 ```
 
 ---
@@ -73,7 +73,7 @@ This helped me understand parent and child processes.
 ### Screenshot 3
 
 ```markdown
-![Process Tree](images/31t3.png)
+![Process Tree](31t3.png)
 ```
 
 ---
@@ -127,7 +127,7 @@ I learned that Linux searches directories listed in PATH from left to right when
 ### Screenshot 4
 
 ```markdown
-![PATH Variable](images/31t4.png)
+![PATH Variable](31t4.png)
 ```
 
 ---
@@ -155,7 +155,7 @@ After updating the PATH variable, Linux was able to locate and execute my custom
 ### Screenshot 5
 
 ```markdown
-![Custom Command Working](images/31t5.png)
+![Custom Command Working](31t5.png)
 ```
 
 ---
