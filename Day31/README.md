@@ -127,7 +127,7 @@ I learned that Linux searches directories listed in PATH from left to right when
 ### Screenshot 4
 
 ```markdown
-![PATH Variable](31t4.png)
+![PATH Variable] (31t4.png)
 ```
 
 ---
