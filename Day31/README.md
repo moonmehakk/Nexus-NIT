@@ -20,9 +20,7 @@ This command showed the first process running on the system. I learned that `sys
 
 ### Screenshot 1
 
-```markdown
 ![PID 1 - systemd](31t1.png)
-```
 
 ---
 
@@ -45,9 +43,7 @@ I learned:
 
 ### Screenshot 2
 
-```markdown
 ![Current Shell Information](31t2.png)
-```
 
 ---
 
@@ -72,9 +68,7 @@ This helped me understand parent and child processes.
 
 ### Screenshot 3
 
-```markdown
 ![Process Tree](31t3.png)
-```
 
 ---
 
@@ -126,9 +120,7 @@ I learned that Linux searches directories listed in PATH from left to right when
 
 ### Screenshot 4
 
-```markdown
-![PATH Variable] (31t4.png)
-```
+![PATH Variable](31t4.png)
 
 ---
 
@@ -154,9 +146,7 @@ After updating the PATH variable, Linux was able to locate and execute my custom
 
 ### Screenshot 5
 
-```markdown
 ![Custom Command Working](31t5.png)
-```
 
 ---
 
@@ -239,4 +229,4 @@ pstree
 
 # Lab Summary
 
-In this lab I learned how Linux starts the login process using `systemd`, how processes are organized using PID and PPID, and the difference between Login and Non-Login shells. I explored Bash initialization files such as `.bashrc`, `.bash_profile`, and `.bash_logout`, and learned how the PATH variable helps Linux locate commands. The most interesting activity was creating my own custom command and making it available system-wide through PATH configuration.
+In this lab I learned how Linux starts the login process using `systemd`, how processes are organized using PID and PPID, and the difference between Login and Non-Login shells. I explored Bash initialization files such as `.bashrc`, `.bash_profile`, and `.bash_logout`, and learned how the PATH variable helps Linux locate commands. The most interesting activity was creating my own custom command and making it available through PATH configuration.
